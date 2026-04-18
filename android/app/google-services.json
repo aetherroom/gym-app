@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "745796420065",
+    "project_id": "gym-app-koarakun",
+    "storage_bucket": "gym-app-koarakun.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:745796420065:android:57e53de31799e8951a12a0",
+        "android_client_info": {
+          "package_name": "com.example.gym_app_main"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCj2xYsjBDQQ1Dl80e_w3RIT4IcbuhErBM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
